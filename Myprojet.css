@@ -1,0 +1,703 @@
+::-webkit-scrollbar{
+  width:0;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+  overflow-x: hidden;
+  margin: 0px;
+  padding: 0px;
+  width:100vw;
+  height: 100vh;
+  justify-content: center;
+  background-size: cover;
+  animation: scroll 0.1s 5s linear;
+  animation-fill-mode: both;
+}
+@keyframes scroll{
+  from{
+    overflow-y: hidden;
+  }
+  to{
+    overflow-y: auto;
+  }
+}
+@font-face{
+  font-family: 'Audio';
+  src: url(Nirequa.woff2) format("woff2");
+}
+.first{
+  display: block;
+  background-image: url(https://i.postimg.cc/sDMLn2CG/Background.jpg
+);
+  background-size: cover;
+  z-index: 0;
+  height: 100vh;width:100vw;
+  overflow: hidden;
+  margin: 0px;
+}
+
+.maintext{
+  color: white;
+  font-family: 'Audiowide';
+  font-weight: 400;
+  font-style: normal;
+  position: absolute;
+  bottom: 45%;right:23%;
+  height: 100px;width:900px;
+  font-size:clamp(8rem,10vw,8rem);
+  font-style: bold;
+  z-index: 1;
+  animation: text 1s 2s ease-in-out both;
+}
+@keyframes text{
+  from{
+    opacity: 0;
+  }
+  to{
+    opacity: 1;
+  }
+}
+.mainrobot{
+  height: 650px;width:500px;
+  background-image: url(https://i.postimg.cc/wT1rWBYD/Robot.png
+);
+  background-size: 500px 650px ;
+  background-position: center;
+  position: absolute;
+  bottom: 0%;
+  right: 35%;
+  z-index: 2;
+} 
+.mainrobot:hover{
+  filter: drop-shadow(0px 0px 10px white);
+}
+.radar{
+  height: 400px;width:300px;
+  border-radius: 15%;
+  background-image: url(https://i.postimg.cc/L6JWysFf/P.jpg
+);
+  background-size: cover;
+  position: absolute;
+  right:30px;bottom:100px;
+  box-shadow: white 0px 0px 10px;
+  animation: radar 1s 3s ease-in-out;
+  animation-fill-mode: both;
+  transition: all 0.8s ease;
+  color: white;
+}
+@keyframes radar{
+  from{
+    opacity: 0;
+    right:-200px;
+  }
+  to{
+    opacity: 1;
+    right:30px;
+  }
+}
+.radar:hover{
+  scale: 1.05;
+  transition: all 0.8s ease;
+}
+.nouveu{
+  font-family: 'Audio','Audiowide';
+  color: white;
+  position: absolute;
+  text-align: center;
+  bottom: 0%;right:10%;left:10%;
+}
+.logo{
+  background-image: url(https://raw.githubusercontent.com/jokerda66-808/Gif/refs/heads/main/1765616886590.png);
+  background-size: cover;
+  height: 150px;width:150px;
+  position: absolute;
+  right: 45%;
+}
+ul{
+    width:150vw;
+    list-style:none;
+    display: flex;
+    justify-content: space-between;
+}
+header{
+    position:fixed;
+    width:95vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 20px;
+  z-index: 10;
+  animation: head 1s 2s;
+  animation-timing-function: ease-in-out;
+  animation-fill-mode: both;
+}
+@keyframes head{
+  from{
+    opacity: 0;
+    top:-150px;
+  }
+  to{
+    opacity: 1;
+    top:0px;
+  }
+}
+button {
+  font-family: "Audio",'Audiowide';
+  position: relative;
+  padding: 10px 20px;
+  border-radius: 20px;
+  border: none;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 2px;
+  background: transparent;
+  color: #fff;
+  overflow: hidden;
+  box-shadow: 0 0 0 0 transparent;
+  -webkit-transition: all 0.2s ease-in;
+  -moz-transition: all 0.2s ease-in;
+  transition: all 0.2s ease-in;
+}
+
+button:hover {
+  cursor: pointer;
+  background: rgb(170, 170, 170);
+  box-shadow: 0 0 30px 5px rgba(250, 250, 250, 0.815);
+  -webkit-transition: all 0.2s ease-out;
+  -moz-transition: all 0.2s ease-out;
+  transition: all 0.2s ease-out;
+}
+
+button:hover::before {
+  -webkit-animation: sh02 0.5s 0s linear;
+  -moz-animation: sh02 0.5s 0s linear;
+  animation: sh02 0.5s 0s linear;
+}
+
+button::before {
+  content: '';
+  display: block;
+  width: 0px;
+  height: 86%;
+  position: absolute;
+  top: 7%;
+  left: 0%;
+  opacity: 0;
+  background: #fff;
+  box-shadow: 0 0 50px 30px #fff;
+  -webkit-transform: skewX(-20deg);
+  -moz-transform: skewX(-20deg);
+  -ms-transform: skewX(-20deg);
+  -o-transform: skewX(-20deg);
+  transform: skewX(-20deg);
+}
+
+@keyframes sh02 {
+  from {
+    opacity: 0;
+    left: 0%;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+    left: 100%;
+  }
+}
+
+button:active {
+  box-shadow: 0 0 0 0 transparent;
+  -webkit-transition: box-shadow 0.2s ease-in;
+  -moz-transition: box-shadow 0.2s ease-in;
+  transition: box-shadow 0.2s ease-in;
+}
+.v{
+  height: 150px;width:150px;
+  background-image: url(https://raw.githubusercontent.com/jokerda66-808/Gif/refs/heads/main/a779679ec40164b9b49a56487828cad2.gif);
+  background-size: cover;
+  border-radius: 10%;
+  box-shadow: 0px 0px 5px white;
+  position : absolute;
+  bottom:5%;
+  left:5%;
+  animation: vu 1s 4s ease-in-out both;
+}
+@keyframes vu{
+  from{
+    left:-20%;
+  }
+  to{
+    left:5%;
+  }
+}
+
+.second{
+  position: relative;
+  height: 100vh;width:100vw;
+  background: black;
+  background-size: cover;
+  margin: 0px;
+  padding: 0px;
+  z-index: 3;
+}
+.image1{
+  height: 40vh;width:25vw;
+  position: absolute;
+  background-image:linear-gradient(to bottom,rgb(23,24,26)35%,rgb(17,17,17)65%);
+  filter: blur;
+  border:solid rgb(30,30,30) 2px ;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 20%;left: 10%;
+  animation: appear ease;
+  animation-timeline:view();
+  animation-range:(entry 0% cover 30%);
+}
+.image2{
+  height: 40vh;width:25vw;
+  position: absolute;
+  background-image:linear-gradient(to bottom,rgb(23,24,26)35%,rgb(17,17,17)65%);
+  filter: blur;
+  border:solid rgb(30,30,30) 2px ;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 20%;left: 37.5%;
+  animation: appear ease;
+  animation-timeline:view();
+  animation-range:(entry 0% cover 20%);
+}
+.image3{
+  height: 40vh;width:25vw;
+  position: absolute;
+  background-image:linear-gradient(to bottom,rgb(23,24,26)35%,rgb(17,17,17)65%);
+  border:solid rgb(30,30,30) 2px ;
+  filter: blur;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 20%;left: 65%;
+  animation: appear ease;
+  animation-timeline:view();
+  animation-range:(entry 0% cover 20%);
+}
+.de{
+  font-family: 'Audio','Audiowide';
+  font-weight: 300;
+  height: 100px;
+  width:300px;
+  font-size: clamp(3rem,10vw,3rem);
+  color: white;
+  text-shadow: white 0px 0px 10px;
+  position: absolute;
+  left: 40%;
+  bottom: 60%;
+  animation: appear ease;
+  animation-timeline:view();
+  animation-range:(entry 0% cover 20%);
+}
+.emo{
+  font-family: 'Audio';
+  color: white;
+  text-align: center;
+  text-shadow: silver 0px 0px 10px;
+  position: absolute;
+  bottom: 50%;
+  margin: 10px;
+  left: 20px;
+}
+.im,.im2,.im3{
+  font-family: 'Audiowide';
+  color: grey;
+  text-align: center;
+  position: absolute;
+  bottom: 20px;
+  margin: 10px;
+}
+.emorob,.emorob3{
+  height: 60px;width: 60px;
+  position: absolute; 
+  top: 30px;
+  left: 43%;
+  
+}
+.emo2,.emo3{
+  font-family: 'Audio';
+  color: white;
+  text-align: center;
+  text-shadow: silver 0px 0px 10px;
+  position: absolute;
+  bottom: 50%;
+  margin: 10px;
+  left: 20px;
+}
+.emorob2{
+  height: 60px;width: 60px;
+  position: absolute; 
+  top: 30px;
+  left: 43%;
+}
+
+.third{
+  height: 100vh;width: 100vw;
+  background: black;
+  overflow-x: hidden;
+  display: flex;
+  gap: 1em;
+  position: relative;
+  z-index: -5;
+}
+.third img{
+  height: 40vh;
+  size: cover;
+  border-radius: 10px;
+  box-shadow: white 0px 0px 10px;
+  transition: all 1s ease;
+  z-index: 4;
+}
+.slider2{
+  display: flex;
+  gap: 1em;
+  animation: spin2 15s linear infinite;
+  padding-left: 1em;
+  z-index: 4;
+}
+@keyframes spin2{
+  from{
+    translate: 0;
+  }
+  to{
+    translate:-100%;
+  }
+} 
+.sl,.sl2{
+  display: flex;
+  position: absolute;
+  bottom: 20%;
+  z-index: 4;
+}
+.ex {
+  font-family: 'Audio','Audiowide';
+  font-weight: 300;
+  height: 100px;
+  width:500px;
+  font-size: clamp(3rem,10vw,3rem);
+  color: white;
+  text-shadow: white 0px 0px 5px;
+  position: absolute;
+  left: 37%;
+  bottom: 60%;
+  z-index: 4;
+  
+}
+.third img:hover{
+  scale: 1.05;
+}
+.third:has(img:hover) img:not(:hover){
+  filter: blur(10px);
+}
+#particles-js {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  z-index: 3;
+}
+
+
+.four{
+  height: 100vh;
+  width: 100vw;
+  background: black;
+  overflow: hidden;
+  position: relative;
+}
+.h{
+  display: flex;
+  height: 50vh;
+  width: 20vw;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  border: solid white 2px;
+  transition: width 0.9s ease;
+  z-index: 9;
+  position: absolute; 
+  left: 8vw; 
+  bottom: 20%;
+  border-radius: 20px;
+}
+.yhzhom{
+  display: flex;
+}
+.ht,.st,.ft,.gt{
+  width: 20vw;
+  height: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.h.active{
+  width: 84vw;
+  z-index: 20;
+  transition: width 0.9s ease;
+}
+.s{
+  display: flex;
+  position: absolute; 
+  left: 29vw; 
+  bottom: 20%;
+  height: 50vh;
+  width: 20vw;
+  overflow: hidden;
+  transition: width 0.9s ease;
+  z-index: 8;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  border: solid white 2px;
+}
+.s.active{
+  width: 63vw;
+  z-index: 20;
+  transition: width 0.9s ease;
+}
+.f{
+  display: flex;
+  position: absolute; 
+  right: 29vw; 
+bottom: 20%;  
+  height: 50vh;
+  width: 20vw;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(20px);
+  border: solid white 2px;
+  transition: width 0.9s ease;
+  justify-content: flex-end;
+  z-index: 8;
+  border-radius: 20px;
+}
+.f.active{
+  width: 63vw;
+  z-index: 20;
+  transition: width 0.9s ease;
+}
+.g{
+display: flex;
+position: absolute;
+right: 8vw;
+  bottom: 20%;
+height: 50vh;
+width: 20vw;
+overflow: hidden; 
+transition: width 0.9s ease;
+justify-content: flex-end;
+z-index: 9;
+border-radius: 20px;
+background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: solid white 2px;
+}
+.g.active{
+  width: 84vw;
+  z-index: 20;
+  transition: width 0.9s ease;
+}
+
+.contentr h2{
+  font-family:'Audio';
+  transform: translateX(-20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease;
+  position: absolute;
+  bottom: 70%;
+  left: 30%; 
+  font-size:clamp(3rem,20vw,3rem);
+  color: #365;
+}
+.phrase1{
+  font-family:'Audiowide';
+  transform: translateX(20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease;
+  position: absolute;
+  bottom: 5%;
+  left: 30%; 
+  font-size:clamp(2rem,20vw,2rem);
+  color: white;
+}
+.h.active .contentr h2{
+  opacity: 1;
+  transform: translateX(0);
+} 
+.h.active .contentr .phrase1{
+  opacity: 1;
+  transform: translateX(0);
+} 
+.s.active .contenti .phrase2{
+  opacity: 1;
+  transform: translateX(0);
+} 
+.s.active .contenti h2{
+  opacity: 1;
+  transform: translateX(0);
+} 
+.phrase2{
+  font-family:'Audiowide';
+  transform: translateX(20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease;
+  position: absolute;
+  bottom: 5%;
+  left: 33%; 
+  font-size:clamp(1.8rem,20vw,1.8rem);
+  color: white;
+}
+.contenti h2{
+  font-family:'Audio';
+  transform: translateX(-20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease;
+  position: absolute;
+  bottom: 70%;
+  left: 35%; 
+  font-size:clamp(2.8rem,20vw,2.8rem);
+  color: #196;
+}
+.conten h2{
+  font-family:'Audio';
+  transform: translateX(-20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease;
+  position: absolute;
+  bottom: 70%;
+  left: 5%; 
+  font-size:clamp(3rem,20vw,3rem);
+  color: rgb(200,100,0);
+}
+.f.active .conten h2{
+  opacity: 1;
+  transform: translateX(0); 
+} 
+.phrase3{
+  font-family:'Audiowide';
+  transform: translateX(20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease, width 0.9s ease;
+  position: absolute;
+  bottom: 5%;
+  left: 5%; 
+  width: 20vw;
+  font-size:clamp(1.8rem,20vw,1.8rem);
+  color: white;
+}
+.f.active .conten h2{
+  opacity: 1;
+  transform: translateX(0); 
+} 
+.f.active .conten .phrase3{
+  opacity: 1;
+  transform: translateX(0);
+  width: 40vw;
+} 
+.contentt h2{
+  font-family:'Audio';
+  transform: translateX(-20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease;
+  position: absolute;
+  bottom: 70%;
+  left: 5%; 
+  font-size:clamp(3rem,20vw,3rem);
+  color: rgb(15,50,142);
+}
+.g.active .contentt h2{
+  opacity: 1;
+  transform: translateX(0);
+} 
+.phrase4{
+  font-family:'Audiowide';
+  transform: translateX(20);
+  opacity: 0;
+  transition: opacity 0.9s ease,
+  transform 0.9s ease, width 0.9s ease;
+  position: absolute;
+  bottom: 5%;
+  left: 5%;
+  width: 20vw;
+  font-size:clamp(2rem,20vw,2rem);
+  color: white;
+}
+.g.active .contentt .phrase4{
+  opacity: 1;
+  transform: translateX(0);
+  width: 60vw;
+} 
+.fourdom{
+  font-family: 'Audio','Audiowide';
+  font-weight: 300;
+  height: 100px;
+  width:500px;
+  font-size: clamp(3rem,10vw,3rem);
+  color: white;
+  text-shadow: white 0px 0px 5px;
+  position: absolute;
+  left: 37%;
+  bottom: 70%;
+  z-index: 4;
+}
+
+
+.final{
+  height: 100vh;
+  width: 100vw;
+  background: black; 
+  z-index: -5;
+  margin: 0;
+  position: relative;
+}
+.conclusion{
+  font-family: 'Audio','Audiowide';
+  font-weight: 300;
+  height: 100px;
+  width:500px;
+  font-size: clamp(3rem,10vw,3rem);
+  color: white;
+  text-shadow: white 0px 0px 5px;
+  position: absolute;
+  left: 37%;
+  bottom: 70%;
+  z-index: 4;
+}
+.conclu{
+  font-family:'Audiowide';
+  font-weight: 200px;
+  position: absolute; 
+  left: 5vw;
+  right: 5vw;
+  bottom: 2vw;
+  color: white;
+  font-size: clamp(3rem,80vw,3rem);
+  text-align: center;
+}
+@keyframes appear{
+  from{
+    opacity: 0;
+    scale: 0.6;
+  }
+  to{
+    opacity: 1;
+    scale: 1;
+  }
+}
